@@ -57,9 +57,9 @@ input, textarea {
     background:
         linear-gradient(
             180deg,
-            #022617 0%,
-            #03311d 40%,
-            #014d2c 100%
+            #022623 0%,
+            #03312f 40%,
+            #014d4d 100%
         );
     border-right:1px solid rgba(255,255,255,.06);
     box-shadow:
@@ -96,7 +96,7 @@ input, textarea {
     border-bottom:
         1px solid rgba(255, 255, 255, 0.133);
     backdrop-filter:blur(10px);
-    background-color: #021d1190;
+    background-color: #021d1990;
 }
 
 .sidebar-header img{
