@@ -385,7 +385,8 @@ def admin_survey():
         "admin/survey.html",
         surveys=pagination.items,
         pagination=pagination,
-        per_page=per_page
+        per_page=per_page,
+        active_page="survey"
     )
 
 @app.route("/admin/notifikasi")
@@ -872,7 +873,8 @@ def detail_survey(survey_id):
         survey=survey,
         responses=responses,
         parsed_questions=parsed_questions,
-        selected_response=selected_response
+        selected_response=selected_response,
+        active_page="survey"
     )
 
 
